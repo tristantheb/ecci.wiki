@@ -32,4 +32,4 @@ Make sure to replace ./path/to/Simulator.js with the actual file path in your pr
 
 This setup enables you to use the functionalities provided by the `Simulator` module in your HTML and JavaScript files.
 
-For further explanations on parameters, please refer to the advanced explanations on parameters.
+For further explanations on parameters, please refer to the [advanced explanations on parameters](https://github.com/tristantheb/ecci/wiki/Parameters).
