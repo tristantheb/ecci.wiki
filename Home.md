@@ -10,11 +10,11 @@ Let's get started!
 
     Get started with the installation process. Follow the step-by-step guide to set up the Vehicle Registration Cost Simulator on your system.
 
-* [How to Use]()
+* [How to Use](https://github.com/tristantheb/ecci/wiki/How-to-Use)
 
     Learn how to effectively utilize the simulator to estimate vehicle registration costs. This section provides detailed instructions for a seamless experience.
 
-* [Parameters]()
+* [Parameters](https://github.com/tristantheb/ecci/wiki/Parameters)
 
     Understand the various parameters and settings used in the simulator. Get acquainted with regional taxes, CO2 emissions, TMOM, and governmental malus.
 
