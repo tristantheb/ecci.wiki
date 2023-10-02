@@ -6,7 +6,7 @@ Let's get started!
 
 ## Summary
 
-* [Install]()
+* [Install](https://github.com/tristantheb/ecci/wiki/Install)
 
     Get started with the installation process. Follow the step-by-step guide to set up the Vehicle Registration Cost Simulator on your system.
 
